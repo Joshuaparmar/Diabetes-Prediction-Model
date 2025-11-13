@@ -1,0 +1,2 @@
+Newsapi key =d1387dcbdff84a47a526126fe6599c44
+ Alpha Vantage!=MEXE8ETWPY0RXWLK
